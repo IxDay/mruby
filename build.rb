@@ -19,6 +19,7 @@ def setup(conf)
 
   # Generate mruby command
   conf.gem :core => "mruby-bin-mruby"
+  conf.gem :mgem => "mruby-catch-throw"
 
   # Those are forked gem to allow proper cross compilation,
   # they are dependencies of the other gems listed below
